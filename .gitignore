@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local data and heavy artifacts (avoid pushing large files)
+server/artifacts/
+data/
+
+# OS files
+Thumbs.db
+.DS_Store
